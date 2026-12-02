@@ -262,8 +262,9 @@ footer img{width:170px;display:block}
 .voltar svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* ---- contato: agenda embutida, WhatsApp e formulário curto */
-.agenda{border-radius:24px;overflow:hidden;background:#0B1E2D;border:1px solid rgba(11,30,45,.15);min-height:640px}
-.agenda iframe{width:100%;height:700px;border:0;display:block}
+.contgrid{align-items:stretch}
+.agenda{border-radius:24px;overflow:hidden;background:#0B1E2D;border:1px solid rgba(11,30,45,.15);min-height:520px;display:flex;align-items:center;justify-content:center}
+.agenda iframe{width:100%;height:700px;border:0;display:block;align-self:stretch}
 .agenda .vazio{padding:56px 40px;text-align:center;color:#fff}
 .agenda .vazio h3{font-size:26px;font-weight:800;margin:18px 0 10px}
 .agenda .vazio p{font-size:16px;line-height:1.5;color:rgba(234,241,247,.8);max-width:420px;margin:0 auto 24px}
@@ -275,7 +276,11 @@ footer img{width:170px;display:block}
 .formc input:focus,.formc textarea:focus{border-color:#E8833A;box-shadow:0 0 0 3px rgba(232,131,58,.22)}
 .formc .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;line-height:1.45;color:#5A7285}
 .formc .chk input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:#E8833A}
-.formc .btn{border:0;cursor:pointer;font-family:Archivo,sans-serif;width:100%}
+.formc .btn{border:0;cursor:pointer;font-family:Archivo,sans-serif;width:100%;box-shadow:none}
+.formcard{box-shadow:0 24px 50px -34px rgba(11,30,45,.4);display:flex;flex-direction:column;justify-content:center}
+.canais4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+.canais4 .canal{padding:20px 22px;color:#fff;background:#0B1E2D;transition:transform .3s,border-color .3s}
+.canais4 a.canal:hover{transform:translateY(-3px);border-color:#E8833A}
 .formc .fmsg{font-size:13px;line-height:1.4;color:#2A76A9;min-height:18px}
 .formc .fmsg.erro{color:#E8833A}
 .canal a{display:block}
@@ -417,18 +422,22 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
 }
 
 @media (max-width:1024px){
+ .canais4{grid-template-columns:1fr 1fr}
+ .agenda{min-height:420px}
  .hero.grande .wrap{align-items:center}
  .entregas{grid-template-columns:1fr 1fr}
  .lista a.card{grid-template-columns:auto 1fr;gap:20px}
  .lista a.card .saiba{grid-column:1/-1}
 }
 @media (max-width:720px){
+ .canais4{grid-template-columns:1fr}
  .hero.grande{min-height:0;padding:104px 0 56px}
  .hero.grande .acoes{align-items:stretch;width:100%}
  .entregas{grid-template-columns:1fr}
  .tecs{gap:10px;margin-top:30px}
  .tchip{padding:11px 14px;font-size:14.5px}
- .agenda,.agenda iframe{min-height:560px;height:620px}
+ .agenda{min-height:360px}
+ .agenda iframe{height:620px}
  .agenda .vazio{padding:40px 24px}
  .wapp{right:14px;bottom:14px;padding:13px 16px}
  .wapp span{display:none}
