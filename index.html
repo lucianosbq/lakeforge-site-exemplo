@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Início | LakeForge (exemplo v0.3)</title><link rel="stylesheet" href="estilo.css"></head><body><header><div class="wrap"><a href="index.html"><img src="assets/logo/lakeforge-horizontal-mono-branco.svg" alt="LakeForge"></a><nav><a href="index.html" class="on">Início</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a class="btn s" href="contato.html">Agendar diagnóstico</a></nav></div></header><div class="hero grande"><canvas id="malha" class="malha"></canvas><div class="wrap"><div><span class="eyebrow"><i></i>Dados e inteligência artificial</span>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Início | LakeForge (exemplo v0.3)</title><link rel="stylesheet" href="estilo.css"></head><body><header><div class="wrap"><a href="index.html"><img src="assets/logo/lakeforge-horizontal-mono-branco.svg" alt="LakeForge"></a><button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span></button><nav><a href="index.html" class="on">Início</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a class="btn s" href="contato.html">Agendar diagnóstico</a></nav></div></header><div class="hero grande"><canvas id="malha" class="malha"></canvas><div class="wrap"><div><span class="eyebrow"><i></i>Dados e inteligência artificial</span>
 <h1><span class="grad">Dados organizados para a decisão</span> <span class="acc">acontecer.</span></h1>
 <p class="apoio">Estruturamos a base de dados da sua empresa para que relatórios, painéis e IA sirvam à decisão, com linguagem de negócio e sem depender de uma única ferramenta.</p>
 <div class="acoes"><a class="btn" href="contato.html">Agende uma reunião de diagnóstico</a><a class="ghost" href="servicos.html">Ver serviços</a></div></div>
@@ -50,7 +50,7 @@ if(!n||!ok){m.className='fmsg erro';m.textContent='Preencha o nome e um e-mail v
 if(!f.lgpd.checked){m.className='fmsg erro';m.textContent='Marque o consentimento para continuar.';return}
 m.className='fmsg';m.textContent='Prévia do site: nenhum dado foi enviado nem guardado.'})})();</script><script>(function(){var tr=document.getElementById('ntrack');if(!tr)return;
 var orig=[].slice.call(tr.children),n=orig.length,dots=[].slice.call(document.querySelectorAll('#ndots i')),pausa=false,i=0,ocupado=false;
-function vis(){return window.innerWidth<900?1:3}
+function vis(){var w=window.innerWidth;return w<=720?1:(w<=1024?2:3)}
 var cl=[];function clones(){cl.forEach(function(c){c.remove()});cl=[];var k=Math.min(vis(),n);for(var j=0;j<k;j++){var c=orig[j].cloneNode(true);c.setAttribute('aria-hidden','true');tr.appendChild(c);cl.push(c)}}
 function passo(){return orig[0].getBoundingClientRect().width+22}
 function pos(){tr.style.transform='translateX('+(-i*passo())+'px)';dots.forEach(function(d,k){d.classList.toggle('on',k===((i%n)+n)%n)})}
@@ -67,4 +67,7 @@ var vw=document.querySelector('.nview');vw.addEventListener('mouseenter',functio
 window.addEventListener('resize',function(){clones();sem(function(){pos()});ocupado=false});
 function abre(e){var c=e.target.closest('.ncard');if(!c)return;if(e.type==='keydown'&&e.key!=='Enter')return;if(e.type==='click'&&e.target.closest('a'))return;window.open(c.getAttribute('data-url'),'_blank','noopener')}
 tr.addEventListener('click',abre);tr.addEventListener('keydown',abre);
-clones();pos();setInterval(function(){if(!pausa)prox()},5000);})();</script></body></html>
+clones();pos();setInterval(function(){if(!pausa)prox()},5000);})();</script><script>(function(){var h=document.querySelector('header');var b=document.querySelector('.menu');if(!h||!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+[].slice.call(h.querySelectorAll('nav a')).forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false')})});
+window.addEventListener('resize',function(){if(window.innerWidth>900){h.classList.remove('open');b.setAttribute('aria-expanded','false')}});})();</script></body></html>
