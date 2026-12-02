@@ -182,6 +182,10 @@ footer img{width:170px;display:block}
 .chip img{filter:brightness(0) invert(1) opacity(.88);background:transparent!important}
 .vers{display:inline-block;margin-top:10px;padding:6px 12px;border-radius:99px;border:1px solid rgba(232,131,58,.6);color:#F4F7FA;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 
+.fio.t0 b{background:#E8833A;box-shadow:0 0 14px 3px rgba(232,131,58,.75);animation-duration:1.6s}
+.fio.t1 b{background:#2E7DB2;box-shadow:0 0 14px 4px rgba(46,125,178,.95);animation-duration:2.8s}
+.fio.t2 b{background:#6FB8E6;box-shadow:0 0 14px 3px rgba(111,184,230,.8);animation-duration:4.4s}
+
 .evid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
 .ev{padding:26px 24px 22px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.15);display:flex;flex-direction:column}
 .ev .lab{font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7FA3BF}
