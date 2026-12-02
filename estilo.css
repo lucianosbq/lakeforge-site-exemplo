@@ -421,7 +421,16 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
  .dnota{margin-top:26px}
 }
 
+.contgrid{grid-template-columns:1fr 300px;gap:24px;align-items:stretch}
+.contunico{display:grid;grid-template-columns:1fr 1fr;border-radius:24px;overflow:hidden;border:1px solid rgba(11,30,45,.12);box-shadow:0 30px 60px -36px rgba(11,30,45,.45)}
+.contunico .agenda{border-radius:0;border:0;min-height:0}
+.contunico .formcard{border-radius:0;border:0;box-shadow:none;padding:34px 34px 30px}
+.contgrid .canais4{grid-template-columns:1fr;margin-top:0;align-content:stretch;grid-auto-rows:1fr}
+nav a.lang{border:1px solid rgba(255,255,255,.28);border-radius:99px;padding:6px 12px;font-size:12.5px;letter-spacing:.12em;color:#EAF1F7}
+nav a.lang:hover{border-color:#E8833A;color:#fff}
 @media (max-width:1024px){
+ .contgrid{grid-template-columns:1fr}
+ .contgrid .canais4{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
  .canais4{grid-template-columns:1fr 1fr}
  .agenda{min-height:420px}
  .hero.grande .wrap{align-items:center}
@@ -430,6 +439,9 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
  .lista a.card .saiba{grid-column:1/-1}
 }
 @media (max-width:720px){
+ .contunico{grid-template-columns:1fr}
+ .contunico .formcard{padding:24px 22px}
+ .contgrid .canais4{grid-template-columns:1fr}
  .canais4{grid-template-columns:1fr}
  .hero.grande{min-height:0;padding:104px 0 56px}
  .hero.grande .acoes{align-items:stretch;width:100%}
