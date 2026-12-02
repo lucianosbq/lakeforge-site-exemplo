@@ -252,7 +252,8 @@ footer img{width:170px;display:block}
 .tecs{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:44px}
 .tchip{display:inline-flex;align-items:center;gap:12px;padding:13px 20px;border-radius:12px;background:#fff;border:1px solid rgba(11,30,45,.12);font-weight:700;font-size:16px;color:#0B1E2D;box-shadow:0 14px 30px -22px rgba(11,30,45,.4);transition:transform .3s,border-color .3s}
 .tchip:hover{transform:translateY(-3px);border-color:#2A76A9}
-.tl{width:24px;height:24px;flex:none;object-fit:contain;filter:grayscale(1) opacity(.8)}
+.tl{width:24px;height:24px;flex:none;display:inline-block;background:#2A76A9;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
+.esc .tl{background:#6FB8E6}
 .centro{text-align:center}
 .centro h2,.centro .apoio{margin-left:auto;margin-right:auto}
 .esc .tchip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#fff;box-shadow:none}
