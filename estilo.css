@@ -221,8 +221,9 @@ footer img{width:170px;display:block}
 .chip i,.chip i.o,.chip i.v{background:#6FB8E6}
 .fonte .ics s::after{background:#EAF1F7!important;transform:none!important}
 .fonte .ics s:nth-child(3)::after{border-radius:2px}
-.ing .pill i{background:#6FB8E6!important}
-.ing .pill:first-of-type i{background:#E8833A!important}
+.ing .pill:nth-of-type(2) i{background:#E8833A!important}
+.ing .pill:nth-of-type(3) i{background:#2E7DB2!important}
+.ing .pill:nth-of-type(4) i{background:#6FB8E6!important}
 
 /* ---- diagrama: um box acende por vez, de forma aleatória */
 .chip{animation:none!important;transition:box-shadow .6s,border-color .6s,background .6s}
