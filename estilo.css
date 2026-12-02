@@ -432,6 +432,8 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
 .contgrid{grid-template-columns:1fr 300px;gap:24px;align-items:stretch}
 .contunico{display:grid;grid-template-columns:1fr 1fr;border-radius:24px;overflow:hidden;border:1px solid rgba(11,30,45,.12);box-shadow:0 30px 60px -36px rgba(11,30,45,.45)}
 .contunico .agenda{border-radius:0;border:0;min-height:0}
+.agenda:has(.calendly-inline-widget){background:#fff;align-items:stretch;justify-content:stretch}
+.agenda .calendly-inline-widget{width:100%;height:100%!important;min-height:640px}
 .contunico .formcard{border-radius:0;border:0;box-shadow:none;padding:34px 34px 30px}
 .contgrid .canais4{grid-template-columns:1fr;margin-top:0;align-content:stretch;grid-auto-rows:1fr}
 nav a.lang{border:1px solid rgba(255,255,255,.28);border-radius:99px;padding:6px 12px;font-size:12.5px;letter-spacing:.12em;color:#EAF1F7}
