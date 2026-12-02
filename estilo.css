@@ -210,6 +210,10 @@ footer img{width:170px;display:block}
 .fonte .ic.salesforce{--h:clamp(28px,8.6cqw,38px)}
 .fonte .lg em{font-size:clamp(13px,4.3cqw,19px);font-weight:600;color:#E3ECF3;white-space:nowrap;line-height:1}
 
+.fonte .ic{margin:0!important;position:static!important;transform:none!important;box-shadow:none!important}
+.fonte .rot{letter-spacing:.13em}
+.fonte .ics{row-gap:clamp(8px,2.2cqw,12px)}
+
 .evid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
 .ev{padding:26px 24px 22px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.15);display:flex;flex-direction:column}
 .ev .lab{font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7FA3BF}
