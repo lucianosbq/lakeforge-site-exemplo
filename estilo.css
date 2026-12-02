@@ -245,8 +245,8 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
  .passos{grid-template-columns:repeat(2,1fr)}
  .fontes{grid-template-columns:repeat(2,1fr)}
  .cx{gap:0}
- .base+.cx{display:none}
- .base+.cx+.fontes{margin-top:18px}
+ .base+.cx{grid-template-columns:repeat(2,1fr);gap:20px}
+ .base+.cx .col:nth-child(n+3){display:none}
  .fotos{grid-template-columns:1fr 1fr 1fr;gap:14px}
  .foto{height:300px}
  .lista .card{grid-template-columns:1fr;gap:18px}
@@ -304,7 +304,8 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
  .base{padding:20px 18px}
  .linha{grid-template-columns:1fr;gap:8px;padding:10px 0}
  .chip{font-size:13.5px;padding:9px 12px}
- .cx{display:none}
+ .cx,.base+.cx{display:grid;grid-template-columns:1fr;gap:0;height:58px}
+ .cx .col:nth-child(n+2),.base+.cx .col:nth-child(n+2){display:none}
  .dbox+.base{margin-top:18px}
  .base+.fontes{margin-top:18px}
  .ing{flex-wrap:wrap;margin-top:22px}
@@ -320,8 +321,8 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
  footer img{width:150px}
  .vers{font-size:10.5px;letter-spacing:.1em;line-height:1.5;border-radius:14px}
  /* diagrama no celular: mais ar entre blocos, grupos e itens */
- .dg>.dbox{margin-bottom:22px;padding:22px 20px}
- .dg>.base{margin-bottom:22px;padding:24px 20px}
+ .dg>.dbox{margin-bottom:0;padding:22px 20px}
+ .dg>.base{margin-bottom:0;padding:24px 20px}
  .dg>.fontes{margin-top:0}
  .dg .chips{gap:12px;margin-top:16px}
  .dg .chip{padding:10px 14px;font-size:14px}
