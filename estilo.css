@@ -227,6 +227,10 @@ footer img{width:170px;display:block}
 
 .fonte{padding:0!important;border-radius:22px!important}
 .fonte .fi{padding:4.7cqw 5.8cqw 5.1cqw}
+.fonte:not(.amplo) .ic{--h:5.72cqw!important}
+.fonte:not(.amplo) .ics{column-gap:6.16cqw!important;row-gap:2.9cqw!important}
+.fonte:not(.amplo) .lg em{font-size:clamp(11.5px,4.73cqw,24px)!important}
+.fonte:not(.amplo) .ic{shape-rendering:geometricPrecision}
 .fonte.amplo .ic{--h:6.76cqw!important}
 .fonte.amplo .ic.sap{--h:7.67cqw!important}
 .fonte.amplo .ic.totvs{--h:5.59cqw!important}
