@@ -56,7 +56,7 @@ a.forEach(function(e){e.addEventListener('click',function(ev){if(num){ev.prevent
 ev.preventDefault();if(av){av.classList.add('on');clearTimeout(t);t=setTimeout(function(){av.classList.remove('on')},3800)}})})})();</script><script>(function(){var l=document.querySelector('a.lang');if(!l)return;
 l.addEventListener('click',function(){try{localStorage.setItem('lf-lang',l.getAttribute('hreflang')==='en'?'en':'pt')}catch(e){}});
 try{var s=localStorage.getItem('lf-lang'),en=document.documentElement.lang==='en';
-if((s==='en'&&!en)||(s==='pt'&&en)){location.replace(l.getAttribute('href')+location.hash)}}catch(e){}})();</script><script>(function(){var ch=[].slice.call(document.querySelectorAll('.dg .chip')),dg=document.querySelector('.dg');if(!ch.length||!dg)return;
+if(s==='en'&&!en){location.replace(l.getAttribute('href')+location.hash)}}catch(e){}})();</script><script>(function(){var ch=[].slice.call(document.querySelectorAll('.dg .chip')),dg=document.querySelector('.dg');if(!ch.length||!dg)return;
 var ult=-1,vis=true;
 function prox(){var i;do{i=Math.floor(Math.random()*ch.length)}while(i===ult&&ch.length>1);ult=i;var c=ch[i];c.classList.add('acende');setTimeout(function(){c.classList.remove('acende')},1400)}
 if('IntersectionObserver' in window){vis=false;new IntersectionObserver(function(e){vis=e[0].isIntersecting},{threshold:.15}).observe(dg)}
