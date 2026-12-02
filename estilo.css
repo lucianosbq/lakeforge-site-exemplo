@@ -213,12 +213,14 @@ footer img{width:170px;display:block}
 
 /* ---- menos cor: um tom de ponto, logos em um tom só, fotos na paleta */
 .chip i,.chip i.o,.chip i.v{background:#6FB8E6}
-.chip img{background:none!important;padding:0!important;border-radius:0!important;filter:brightness(0) invert(1);opacity:.9}
-.fonte .ics img{background:none!important;filter:brightness(0) invert(1);opacity:.9;border:1px solid rgba(255,255,255,.2);padding:6px!important}
 .fonte .ics s::after{background:#EAF1F7!important;transform:none!important}
 .fonte .ics s:nth-child(3)::after{border-radius:2px}
 .ing .pill i{background:#6FB8E6!important}
 .ing .pill:first-of-type i{background:#E8833A!important}
+
+/* ---- diagrama: um box acende por vez, de forma aleatória */
+.chip{animation:none!important;transition:box-shadow .6s,border-color .6s,background .6s}
+.chip.acende{box-shadow:0 0 26px -2px rgba(111,184,230,.6);border-color:rgba(111,184,230,.85);background:rgba(111,184,230,.18)}
 
 /* ---- hero centrado e limpo */
 .hero.grande{min-height:760px;padding:130px 0 90px}
@@ -244,11 +246,10 @@ footer img{width:170px;display:block}
 .tecs{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:44px}
 .tchip{display:inline-flex;align-items:center;gap:12px;padding:13px 20px;border-radius:12px;background:#fff;border:1px solid rgba(11,30,45,.12);font-weight:700;font-size:16px;color:#0B1E2D;box-shadow:0 14px 30px -22px rgba(11,30,45,.4);transition:transform .3s,border-color .3s}
 .tchip:hover{transform:translateY(-3px);border-color:#2A76A9}
-.tl{width:22px;height:22px;flex:none;background:#2A76A9;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+.tl{width:24px;height:24px;flex:none;object-fit:contain}
 .centro{text-align:center}
 .centro h2,.centro .apoio{margin-left:auto;margin-right:auto}
 .esc .tchip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#fff;box-shadow:none}
-.esc .tl{background:#EAF1F7}
 .tecs.curto{justify-content:flex-start;margin-top:26px}
 
 /* ---- páginas de detalhe */
