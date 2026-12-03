@@ -130,6 +130,7 @@ label{display:block;font-weight:700;font-size:14px;margin-bottom:8px;color:var(-
 footer{background:#081722;padding:36px 0;color:var(--suave);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center}
 footer img{width:170px;display:block}
+.tecnota{margin:22px auto 0;text-align:center;font-size:16px;color:#5A7285}.esc .tecnota{color:#9FB6C8}
 
 .dg{margin-top:50px}
 .dbox{border-radius:22px;padding:24px 28px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.14)}
