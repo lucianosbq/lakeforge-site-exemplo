@@ -553,6 +553,9 @@ nav .lml a.lang[aria-current="true"]{background:rgba(255,255,255,.08);font-weigh
 .rod .rmarca img{width:170px;display:block}
 .rod .rmarca p{font-size:14.5px;line-height:1.55;color:rgba(234,241,247,.82);margin:16px 0 6px}
 .rod .rmarca .peq{color:#7FA3BF;margin:0}
+.rcert{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}
+.rcert span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7FA3BF;font-weight:700}
+.rcert img{height:54px;width:auto;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
 .rsoc{display:flex;gap:10px;margin-top:18px}
 .rsoc a{width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;transition:border-color .2s}
 .rsoc a:hover{border-color:#E8833A}
