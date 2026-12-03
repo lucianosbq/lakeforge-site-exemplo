@@ -498,7 +498,7 @@ header.open .menu span::after{transform:translateY(-6px) rotate(-45deg)}
 .contgrid .canais4{grid-template-columns:1fr;margin-top:0;align-content:start;grid-auto-rows:auto;gap:14px}
 .canais4 .canal{padding:14px 18px;border-radius:18px;gap:14px;grid-template-columns:36px 1fr}
 .canais4 .canal .ic{width:36px;height:36px;border-radius:10px}.canais4 .canal .ic svg{width:20px;height:20px}
-.canais4 .canal b{margin-bottom:3px;font-size:12px}.canais4 .canal span{font-size:16px;overflow-wrap:anywhere}
+.canais4 .canal b{margin-bottom:3px;font-size:12px}.canais4 .canal>div{min-width:0}.canais4 .canal span{font-size:clamp(12.5px,4.1vw,16px);white-space:nowrap}
 nav a.lang{border:1px solid rgba(255,255,255,.28);border-radius:99px;padding:6px 12px;font-size:12.5px;letter-spacing:.12em;color:#EAF1F7}
 nav a.lang:hover{border-color:#E8833A;color:#fff}
 .lm{position:relative;display:inline-flex;align-items:center}
