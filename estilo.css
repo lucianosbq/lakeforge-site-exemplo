@@ -579,5 +579,6 @@ nav .lml a.lang[aria-current="true"]{background:rgba(255,255,255,.08);font-weigh
 .legal li{margin-bottom:6px}
 .legal a{color:#2A76A9;text-decoration:underline}
 .legal b{color:#0B1E2D}
+.legal h3{font-size:18px;line-height:1.3;margin:26px 0 8px;color:#0B1E2D}
 .pend{background:rgba(232,131,58,.16);color:#0B1E2D;border-radius:6px;padding:1px 7px;font-weight:700;font-size:.92em}
 .aviso-legal{padding:18px 20px;border-radius:16px;border:1px dashed rgba(232,131,58,.7);background:#fff;font-size:15px;line-height:1.55;color:#0B1E2D}
