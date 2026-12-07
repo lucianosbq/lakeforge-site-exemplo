@@ -585,4 +585,4 @@ nav .lml a.lang[aria-current="true"]{background:rgba(255,255,255,.08);font-weigh
 .aviso-legal{padding:18px 20px;border-radius:16px;border:1px dashed rgba(232,131,58,.7);background:#fff;font-size:15px;line-height:1.55;color:#0B1E2D}
 
 /*faq*/.faq{background:#F4F7FA;color:var(--navy);padding:80px 0}.faq .wrap{width:860px;max-width:90%}.faq h2{margin:18px 0 28px}.faq .fi{padding:22px 0;border-top:1px solid rgba(11,30,45,.12)}.faq .fi h3{margin:0 0 8px;font-size:21px;line-height:1.3;color:var(--navy)}.faq .fi p{margin:0;font-size:17px;line-height:1.6;color:#2A4258}/*/faq*/
-/*qualidade2*/.ntag{font-size:12px}.voltar{min-height:36px}.lfp{display:inline-flex;align-items:center;min-height:36px}@media (max-width:720px){.sel{font-size:12px}}/*/qualidade2*/
+/*qualidade2*/.ntag{font-size:12px}.voltar{min-height:36px}.lfp{display:inline-flex;align-items:center;min-height:36px}@media (max-width:720px){.sel{font-size:12px}}.fonte .rot{font-size:clamp(12px,3.6cqw,18px)!important}/*/qualidade2*/
