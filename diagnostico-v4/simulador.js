@@ -10,14 +10,18 @@ let url=new URL(link.href);
 for(let key of ['utm_medium','utm_source','utm_campaign','utm_content','utm_term']){
 let value=tags.get(key);if(value&&/^[\p{L}0-9_. -]{1,80}$/u.test(value))url.searchParams.set(key,value)}
 url.searchParams.set('utm_content',document.body.dataset.slug+'-'+link.dataset.place+'-'+(tags.get('utm_content')||'').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,45));link.href=url.href};
-const form=document.querySelector('#contato form'),button=form.querySelector('button'),notice=form.querySelector('[role=status]'),fields=form.elements;
+const q=s=>document.querySelector(s);
+const endpoint='',form=q('form'),button=form.querySelector('button'),notice=q('[role=status]'),fields=form.elements,params=new URLSearchParams(location.search);
+let id=crypto.randomUUID();
+if(endpoint){button.disabled=false;notice.textContent=''}else{fields.nome.required=fields.empresa.required=fields.whatsapp.required=false;button.disabled=false;button.firstChild.textContent='Continuar para a agenda ';notice.textContent='Envio direto em configuração. A agenda abre sem transmitir os dados preenchidos.'}
 fields.aceite.onchange=()=>fields.email.required=fields.aceite.checked;
-button.disabled=false;
-form.onsubmit=e=>{
-e.preventDefault();const data=Object.fromEntries(new FormData(form));
-if(!/^[1-9]{2}9\d{8}$/.test(data.whatsapp.replace(/\D/g,'').replace(/^55(?=\d{11}$)/,''))){notice.textContent='Confira o DDD e os nove dígitos do celular.';fields.whatsapp.focus();return}
-if(data.nome.trim().length<2||data.empresa.trim().length<2){notice.textContent='Confira seu nome e a empresa.';return}
-const msg=['Solicito uma conversa com a LakeForge.','Segmento: '+form.dataset.segment,'Nome completo: '+data.nome,'Nome da empresa: '+data.empresa,'WhatsApp: '+data.whatsapp,'E-mail: '+(data.email||'Não informado'),'Aceite de marketing: '+(fields.aceite.checked?'Sim':'Não'),'Origem: Site'].join('\r\n');
-notice.textContent='Confirme o envio no aplicativo de e-mail. Se ele não abrir, use comercial@lakeforge.com.br ou agende diretamente.';
-location.href='mailto:comercial@lakeforge.com.br?subject='+encodeURIComponent('Diagnóstico LakeForge | '+form.dataset.segment)+'&body='+encodeURIComponent(msg)
+form.onsubmit=async e=>{
+e.preventDefault();if(!endpoint){location.assign(document.querySelector('a.btn').href);return}if(button.disabled)return;
+let data=Object.fromEntries(new FormData(form));data.id=id;data.segmento=form.dataset.segment;data.aceite=fields.aceite.checked;
+if(data.nome.trim().length<2||data.empresa.trim().length<2){notice.textContent='Confira o nome completo e a empresa.';return}if(!/^[1-9]{2}9\d{8}$/.test(data.whatsapp.replace(/\D/g,'').replace(/^55(?=\d{11}$)/,''))){notice.textContent='Confira o DDD e os nove dígitos do celular.';fields.whatsapp.focus();return}
+for(const k of ['source','medium','campaign','content','term'])data[k]=(params.get('utm_'+k)||'').replace(/[^\p{L}0-9 _.-]/gu,'').slice(0,100);
+button.disabled=true;notice.textContent='Enviando…';
+try{const res=await fetch(endpoint,{method:'POST',credentials:'omit',body:JSON.stringify(data),signal:AbortSignal.timeout(30000)});const reply=await res.json();if(!res.ok||!reply.ok||reply.id!==id)throw Error();
+form.replaceChildren(notice);notice.textContent='Recebemos seu pedido. A equipe da LakeForge entrará em contato pelo WhatsApp para combinar a conversa.'}
+catch{button.disabled=false;notice.textContent='Não conseguimos confirmar o envio. Confira os campos e tente novamente em dois minutos.'}
 };
